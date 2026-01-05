@@ -1,0 +1,12 @@
+# Screenshot Organizer - Dependencies
+# All dependencies are built-in Python modules, no external packages required
+# 
+# Built-in modules used:
+# - tkinter (GUI)
+# - pathlib (file paths)
+# - datetime (date/time handling)
+# - os (operating system interface)
+# - shutil (file operations)
+# - json (configuration storage)
+# - subprocess (Task Scheduler setup)
+
